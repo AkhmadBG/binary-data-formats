@@ -4,8 +4,8 @@ import org.apache.avro.LogicalTypes;
 import org.apache.avro.Schema;
 import org.apache.avro.Schema.Field;
 import org.junit.jupiter.api.Test;
-import ru.yandex.practicum.avro.Gender;
-import ru.yandex.practicum.avro.User;
+import com.example.model.Gender;
+import com.example.model.User;
 
 import java.time.LocalDate;
 import java.util.HexFormat;

@@ -1,5 +1,36 @@
-@namespace("ru.yandex.practicum.avro")
+@namespace("com.example.model")
 protocol UserProtocol {
-	// Опишите схему в соответствии с заданием
-	//  ...
+
+  /** Пол пользователя */
+  enum Gender {
+    male,
+    female
+  }
+
+  /** Пользователь */
+  record User {
+    /** Уникальный идентификатор */
+    int id;
+
+    /** Имя */
+    string firstName;
+
+    /** Отчество (может отсутствовать) */
+    union { null, string } middleName = null;
+
+    /** Фамилия */
+    string lastName;
+
+    /** Список интересов */
+    array<string> interests;
+
+    /** Дата рождения */
+    int birthdate;
+
+    /** Пол */
+    Gender gender;
+
+    /** Контакты (тип связи -> значение) */
+    map<string> contacts;
+  }
 }
